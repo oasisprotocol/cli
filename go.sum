@@ -342,8 +342,8 @@ github.com/oasisprotocol/metadata-registry-tools v0.0.0-20220406100644-7e9a2b991
 github.com/oasisprotocol/metadata-registry-tools v0.0.0-20220406100644-7e9a2b991920/go.mod h1:MKr/giwakLyCCjSWh0W9Pbaf7rDD1K96Wr57OhNoUK0=
 github.com/oasisprotocol/oasis-core/go v0.2606.0 h1:g6mjJ1kq/R/4xq3s75eac8I/fUOpxc/9ZQhJNdp+ntU=
 github.com/oasisprotocol/oasis-core/go v0.2606.0/go.mod h1:1wGeNfbL8YgErnVc+ZIV3LmsGrtw/tu9IlLpOl4XcCg=
-github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.17.0 h1:AuLVIubVxmlAIjH5tBTvvdGLfdppmSwVa55MW/IKIds=
-github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.17.0/go.mod h1:KObCZNXFbt9A8rjgHKcd4Bs7S7hNUvwFKaxka9sOWC8=
+github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.18.0 h1:o3Yi8ANmmodmzSjWBu6+zf8F8BCoKLBnd9Qa2V1vWY8=
+github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.18.0/go.mod h1:UvUJDPt+SMfSrsa9vvW0v9yYhI6DOT5pxvtQnIfFDgk=
 github.com/oklog/run v1.1.0 h1:GEenZ1cK0+q0+wsJew9qUg/DyD8k3JzYsZAi5gYi2mA=
 github.com/oklog/run v1.1.0/go.mod h1:sVPdnTZT1zYwAJeCMu2Th4T21pA3FPOQRfWjQlk7DVU=
 github.com/olekukonko/cat v0.0.0-20250911104152-50322a0618f6 h1:zrbMGy9YXpIeTnGj4EljqMiZsIcE09mmF8XsD5AYOJc=
